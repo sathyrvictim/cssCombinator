@@ -1,0 +1,26 @@
+/* 1. Child Combinator (>) */
+#child-example > div > div {
+  background-color: white;
+  border: 2px dashed gray;
+}
+
+#child-example > div {
+  background-color: yellow;
+  padding: 5px;
+  margin: 5px 0;
+}
+
+
+
+/* 2. Adjacent Sibling Combinator (+) */
+#adjacent-example h2 + p {
+  background-color: lightblue;
+  padding: 5px; 
+}
+
+/* 3. General Sibling Combinator (~) */
+#general-example h2 ~ p {
+  border: 2px solid green;
+  padding: 5px;
+  margin: 5px 0;
+}

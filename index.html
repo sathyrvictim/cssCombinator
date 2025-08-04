@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Combinator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section id="child-example">
+        <div>Child 1 (akan kuning)</div>
+        <div>
+            <div>
+            Child 2 (Tidak kuning, karna cucu)
+            </div>
+        </div>
+    </section>
+
+    <section id="adjacent-example">
+        <h2>Heading</h2>
+        <p>Paragraf 1 (akan biru muda)</p>
+        <p>Paragraf 2 (tidak biru)</p>
+    </section>
+
+    <section id="general-example">
+        <h2>Heading</h2>
+        <p>Paragraf A (akan ada border hijau)</p>
+        <div>Elemen acak</div>
+        <p>Paragraf B (juga ada border hijau)</p>
+    </section>
+</body>
+</html>
