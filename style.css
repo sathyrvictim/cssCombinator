@@ -24,3 +24,53 @@
   padding: 5px;
   margin: 5px 0;
 }
+
+/* Decendant Combinator = if we wanted to select all the child and grand-child divs inside of main  */
+
+/*  main div {
+  border: 2px dotted red;
+} */
+
+/* The divs with the class "child" will get selected by this */
+
+/*  main > div {
+  border: dotted 1px red;
+  margin: 5px;
+} */
+
+
+/* Grand Child combinator = if we wanted to select all the grand child divs inside of main */
+
+/*    main > div > div {
+  border: dotted red;
+}  */
+
+
+/* the adjacent sibling combinator =  only the div with the classes "child group2" will get selected by this */
+
+/*  .group1 + div {
+  border: dotted
+} */
+
+
+/* the adjacent sibling combinator = Only the div with the classes "child group3" will get selected by this */
+
+/*  .group1 + div + div {
+  border: dotted 1px red;
+
+} */
+
+/* the general sibling combinator = All of .group1's div sibling - in this case the 2nd and 3rd .child divs, will get selected by this */
+
+/*.group1 ~ div {
+
+  border: dotted red 1px ;
+  margin: 3px;
+} *
+ 
+/
+
+
+
+
+
